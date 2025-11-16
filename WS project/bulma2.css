@@ -1,0 +1,206 @@
+.header{
+    background-color: #1F2030;
+    z-index: 999;
+}
+
+.search{
+    width: max-content;
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    padding-left: 15px;
+    border-radius: 28px;
+    background: #373952;
+    width: 300px;
+    transition: box-shadow 0.25;
+}
+
+.search:focus-within{
+box-shadow: 0 0 2px rgba(255, 255, 255, 1);
+}
+.search-input{
+    font-size: 16px;
+    color: white;
+    margin-left: 5px;
+    outline: none;
+    border: none;
+    background: transparent;
+    flex: 1;
+}
+
+.search-input::placeholder,
+.search-icon{
+    color: rgba(255, 255, 255, 0.50);
+}
+
+.profile{
+--padding: 8px;
+    background-color: white;
+    padding-top: var(--padding);
+    padding-bottom: var(--padding);
+    padding-left: 9px;
+    padding-right: 9px;
+    border-radius: 40px;
+    transition: opacity 0.5s;
+    margin-left: 30px;
+    color: grey;
+}
+
+.profile:hover{
+    opacity: 0.5;
+}
+
+/*Side bar*/
+
+nav ul{
+  width: 100%;
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+nav li{
+  height: 50px;
+}
+
+nav a{
+  height: 100%;
+  padding: 0 30px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+nav a:hover{
+  background-color: #6a6c8b;
+}
+
+.sidebarclose{
+  position:absolute;
+  margin-top: 85px;
+  top: 0;
+  right: 0;
+  height: 1060px;
+  z-index: 1;
+  width: 50px;
+  background-color: #373952;
+  box-shadow: -10px 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: flex-start;
+}
+
+/*1st slide section*/
+.scrolling-wrapper {
+  margin-left: 20px;
+  margin-right: 20px;
+  overflow-x: auto; 
+  overflow-y: hidden; 
+  white-space: nowrap; 
+  scroll-behavior: smooth;
+  anchor-name: --carousel;
+}
+
+.scrolling-wrapper::-webkit-scrollbar{
+  display: none;
+}
+
+.scrolling-wrapper .column {
+  
+  float: none;
+  vertical-align: top; 
+  flex: 0 0 20em;
+}
+
+.scrolling-wrapper .column.is-one-quarter {
+    width: 300px;
+    height: 210 x;
+
+}
+
+/*2nd slide section*/
+.scrolling-wrapper2 {
+  margin-left: 20px;
+  margin-right: 20px;
+  overflow-x: auto; 
+  overflow-y: hidden; 
+  white-space: nowrap; 
+  scroll-behavior: smooth;
+  anchor-name: --carousel;
+}
+
+.scrolling-wrapper2::-webkit-scrollbar{
+  display: none;
+}
+
+.scrolling-wrapper2 .column {
+  
+  float: none;
+  vertical-align: top; 
+  flex: 0 0 20em;
+}
+
+.scrolling-wrapper2 .column.is-one-quarter {
+    width: 300px;
+    height: 210 x;
+
+}
+
+/*3rd slide section*/
+.scrolling-wrapper3 {
+  margin-left: 20px;
+  margin-right: 20px;
+  overflow-x: auto; 
+  overflow-y: hidden; 
+  white-space: nowrap; 
+  scroll-behavior: smooth;
+  anchor-name: --carousel;
+}
+
+.scrolling-wrapper3::-webkit-scrollbar{
+  display: none;
+}
+
+.scrolling-wrapper3 .column {
+  
+  float: none;
+  vertical-align: top; 
+  flex: 0 0 20em;
+}
+
+.scrolling-wrapper3 .column.is-one-quarter {
+    width: 300px;
+    height: 210 x;
+
+}
+/*4th slide section*/
+.scrolling-wrapper4 {
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-bottom: 20px;
+  overflow-x: auto; 
+  overflow-y: hidden; 
+  white-space: nowrap; 
+  scroll-behavior: smooth;
+  anchor-name: --carousel;
+}
+
+.scrolling-wrapper4::-webkit-scrollbar{
+  display: none;
+}
+
+.scrolling-wrapper4 .column {
+  
+  float: none;
+  vertical-align: top; 
+  flex: 0 0 20em;
+}
+
+.scrolling-wrapper4 .column.is-one-quarter {
+    width: 300px;
+    height: 210 x;
+
+}
