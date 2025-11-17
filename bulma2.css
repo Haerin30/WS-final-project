@@ -93,15 +93,16 @@ nav a:hover{
   justify-content: flex-start;
 }
 
+
 /*1st slide section*/
 .scrolling-wrapper {
   margin-left: 20px;
-  margin-right: 20px;
+  margin-right: 60px;
   overflow-x: auto; 
   overflow-y: hidden; 
   white-space: nowrap; 
   scroll-behavior: smooth;
-  anchor-name: --carousel;
+
 }
 
 .scrolling-wrapper::-webkit-scrollbar{
@@ -124,12 +125,11 @@ nav a:hover{
 /*2nd slide section*/
 .scrolling-wrapper2 {
   margin-left: 20px;
-  margin-right: 20px;
+  margin-right: 60px;
   overflow-x: auto; 
   overflow-y: hidden; 
   white-space: nowrap; 
   scroll-behavior: smooth;
-  anchor-name: --carousel;
 }
 
 .scrolling-wrapper2::-webkit-scrollbar{
@@ -152,12 +152,12 @@ nav a:hover{
 /*3rd slide section*/
 .scrolling-wrapper3 {
   margin-left: 20px;
-  margin-right: 20px;
+  margin-right: 60px;
   overflow-x: auto; 
   overflow-y: hidden; 
   white-space: nowrap; 
   scroll-behavior: smooth;
-  anchor-name: --carousel;
+
 }
 
 .scrolling-wrapper3::-webkit-scrollbar{
@@ -179,13 +179,13 @@ nav a:hover{
 /*4th slide section*/
 .scrolling-wrapper4 {
   margin-left: 20px;
-  margin-right: 20px;
+  margin-right: 60px;
   margin-bottom: 20px;
   overflow-x: auto; 
   overflow-y: hidden; 
   white-space: nowrap; 
   scroll-behavior: smooth;
-  anchor-name: --carousel;
+
 }
 
 .scrolling-wrapper4::-webkit-scrollbar{
@@ -202,5 +202,14 @@ nav a:hover{
 .scrolling-wrapper4 .column.is-one-quarter {
     width: 300px;
     height: 210 x;
+}
 
+/*Hover effect on every game thumbnail*/
+.column img{
+  transition: .5s;
+}
+
+.column img:hover{
+  opacity: 0.5;
+  transition: 0.5s;
 }
